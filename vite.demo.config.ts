@@ -9,7 +9,7 @@ function singleHtml(): Plugin {
       order: 'pre',
       handler(html) {
         const icon = readFileSync(new URL('./assets/brand/k.svg', import.meta.url), 'base64');
-        return html.replace('href="./assets/brand/k.svg"', `href="data:image/svg+xml;base64,${icon}"`);
+        return html.replace('href="./assets/brand/k.svg?v=woven-k"', `href="data:image/svg+xml;base64,${icon}"`);
       },
     },
     generateBundle(_, bundle) {

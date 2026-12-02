@@ -1,3 +1,5 @@
+import brandMark from '../assets/brand/k.svg?raw';
+
 const paths = {
   previous: 'M19 12H5m6-6-6 6 6 6',
   next: 'M5 12h14m-6-6 6 6-6 6',
@@ -17,10 +19,4 @@ export function icon(name: keyof typeof paths) {
 }
 
 export const brandLink = `<a class="brand" href="#/" aria-label="K Fx-Library home">
-  <svg class="brand-mark" viewBox="0 0 52 52" fill="none" aria-hidden="true">
-    <g stroke="currentColor" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="square">
-      <path d="M15 23H5V9q0-4 4-4h7q4 0 4 4v5"/>
-      <path d="M15 30H5v13q0 4 4 4h7q4 0 4-4V27q0-4 3-7L34 8q3-3 7-3h7L32 23h-5"/>
-      <path d="M27 30h7l14 17h-8q-4 0-7-4l-6-7"/>
-    </g>
-  </svg><span class="brand-title">Fx-Library</span></a>`;
+  <span class="brand-mark" aria-hidden="true">${brandMark}</span><span class="brand-title">Fx-Library</span></a>`;

@@ -1,0 +1,22 @@
+{
+  "name": "konnie-fx",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 8086 --open",
+    "build": "tsc --noEmit && vite build",
+    "demo": "tsc --noEmit && vite build --config vite.demo.config.ts",
+    "preview": "vite preview --host 127.0.0.1 --port 8087"
+  },
+  "dependencies": {
+    "pixi.js": "7.4.3",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@types/three": "^0.169.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.1"
+  }
+}

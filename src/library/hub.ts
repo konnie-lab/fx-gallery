@@ -22,7 +22,6 @@ export function setupLibraryHub(fxApp: HTMLElement, onRoute: (active: boolean) =
     fxApp.hidden = !effect;
     root.hidden = Boolean(effect);
     document.body.classList.toggle('hub-active', !effect);
-    document.title = effect ? 'Effect playground | K Fx-Library' : 'K Fx-Library | Effects & Particles';
     if (effect) onSelect(effect.id);
     onRoute(Boolean(effect));
 
